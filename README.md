@@ -62,6 +62,7 @@ List of all company provided AI Chat-bots
 | [Atendente24h](https://atendente24h.com)                            | Atendente24h| R$197/m (BR)  | WhatsApp, AI, SMBs    |
 | [Quad Chat](https://www.quad.chat/)                                 | Quad Labs   | 8$/m          | Media, Online         |
 | [WSUP AI](https://wsupai.app)                                       | Ownland     | Free          | Chat, Characters      |
+| [StudyArena](https://studyarena.com)                                | A1Base      | Free plan     | Study chat, 3 answers |
 
 ---
 

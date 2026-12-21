@@ -63,6 +63,7 @@ List of all company provided AI Chat-bots
 | [Quad Chat](https://www.quad.chat/)                                 | Quad Labs   | 8$/m          | Media, Online         |
 | [WSUP AI](https://wsupai.app)                                       | Ownland     | Free          | Chat, Characters      |
 | [StudyArena](https://studyarena.com)                                | A1Base      | Free plan     | Study chat, 3 answers |
+| [unbottled.ai](https://unbottled.ai/en-GLOBAL/story/uncensored-ai) | unbottled.ai | Free plan     | Multi-model chat, web search |
 
 ---
 

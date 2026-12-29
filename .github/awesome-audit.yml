@@ -1,0 +1,46 @@
+# .github/awesome-audit.yml for dalisoft/awesome-chatbot
+authorized_access:
+  - dalisoft
+  - dependabot[bot]
+minimum_account_age: 60 # days
+minimum_project_age: 45 # days
+auto_close_project_age: 15 # auto-reject & close PRs for projects <= 15d old
+minimum_github_stars: 15
+require_starred: true
+require_branch_up_to_date: warn # warn (optional/preferred) | fail | off
+signed_commits: true
+auto_merge_min_score: 0.82
+reject_max_score: 0.36
+
+pr:
+  presets: conventional-commits
+  title: check    # check | skip (default: skip)
+  commits: skip   # check | skip (default: skip)
+  branch: skip    # check | skip (default: skip)
+
+reviewer:
+  name: Davlatjon Shavkatov
+  email: opensource@dalisoft.uz
+  on_behalf_of: Dav
+  url: https://github.com/dalisoft
+
+models:
+  vision: gpt-6-luna
+  vision_reasoning_effort: high
+
+checks:
+  require_english: true
+  require_public_pricing: false
+  require_self_serve: false
+  verify_pricing_table: false
+
+criteria:
+  include: >
+    Local or self-hosted AI chatbots/models, hosted AI chatbot providers,
+    LLM inference APIs, or AI chatbot leaderboards and resources
+  exclude: >
+    Generic VPS/web host, UI library, CMS, spam wrapper, dead site,
+    or non-AI chat app
+  extra_rules:
+    - 'Use direct canonical links without referral parameters; site must have an English version.'
+    - 'Fill all table columns accurately (Name, Provider, Price/Minimal plan, Features) and match the target section (Local / Self-hosted, Providers, LLM/Inference API, or Resources).'
